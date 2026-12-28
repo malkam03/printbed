@@ -2,6 +2,10 @@
 
 A fixed pull for closing the door from inside, with more room for fingers behind the grip. It does not operate the latch.
 
+![CAD render of the swept Samurai door pull with two recessed screw holes](images/interior-door-pull-cad-render.jpg)
+
+*CAD render of the model, not an installed photo.*
+
 ## The part
 
 My hand was too tight in the opening of a pull I previously tried. This version keeps the underside flatter across the middle and blends the thicker shoulders into the screw pads.
