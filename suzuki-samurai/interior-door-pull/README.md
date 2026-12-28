@@ -36,6 +36,12 @@ The rounded side has little flat bed contact, and the horizontal screw holes hav
 
 Hold the pull against the trim and start both screws before tightening either one. Make sure both feet sit flush, the heads seat in the recesses, and the window crank clears the pull throughout its travel.
 
+![PETG door pull mounted on my Samurai door](images/interior-door-pull-fitted.jpg)
+
+*Shown as printed, without sanding or paint. Sanding and painting could give the pull a smoother finish.*
+
+[Finger clearance](images/interior-door-pull-clearance.jpg) and [recessed screw](images/interior-door-pull-screw-recess.jpg) detail photos.
+
 ## Files
 
 | File | What it is |
