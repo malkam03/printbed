@@ -32,11 +32,15 @@ The mounting dimensions are from the model. Check them against your door and scr
 
 The rounded side has little flat bed contact, and the horizontal screw holes have overhangs. Keep tree supports enabled as on the fitted print. Clear any support material from the holes and recesses before checking fit.
 
-I left the fitted PETG pull as printed, without sanding or paint. Sanding and painting could give it a smoother finish.
-
 ## Fitting
 
 Hold the pull against the trim and start both screws before tightening either one. Make sure both feet sit flush, the heads seat in the recesses, and the window crank clears the pull throughout its travel.
+
+![PETG door pull mounted on my Samurai door](images/interior-door-pull-fitted.jpg)
+
+*Shown as printed, without sanding or paint. Sanding and painting could give the pull a smoother finish.*
+
+[Finger clearance](images/interior-door-pull-clearance.jpg) and [recessed screw](images/interior-door-pull-screw-recess.jpg) detail photos.
 
 ## Files
 
